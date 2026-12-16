@@ -2,7 +2,7 @@
 <p align="center">Backend developer focused on PHP, Symfony, DevOps, and AI-powered automation.</p>
 <p align="center">
   <a href="https://becvar.xyz">Website</a> ·
-  <a href="https://becvar.xyz/projects">Projects</a> ·
+  <a href="https://becvar.xyz/#work">Projects</a> ·
   <a href="mailto:lukas@becvar.xyz">lukas@becvar.xyz</a>
 </p>
 <p align="center">
@@ -23,11 +23,6 @@
 - Over the last ~1 year, I've also been spending more time with compiled languages like **C++** and **Go**.
 - Interested in integrating **AI / LLMs** into applications and development workflows.
 - More details: [becvar.xyz](https://becvar.xyz)
-
-## Selected Links
-- Website: [becvar.xyz](https://becvar.xyz)
-- Projects: [becvar.xyz/projects](https://becvar.xyz/projects)
-- Main personal repository: [admin-suite](https://github.com/lukasbecvar/admin-suite)
 
 ## Socials
 <p>
