@@ -13,7 +13,7 @@
 
 ## Current Focus
 > **[Lorderon](https://presentation.lorderon.eu/)** — my main active project.  
-> Online game server project with its own web portal, user panel, rankings, and multilingual content.
+> Online MMORPG game server.
 - Presentation: [presentation.lorderon.eu](https://presentation.lorderon.eu/)
 - Project site: [lorderon.eu](https://lorderon.eu/)
 
