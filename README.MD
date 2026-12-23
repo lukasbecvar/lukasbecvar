@@ -1,5 +1,5 @@
 <h1 align="center">Lukáš Bečvář</h1>
-<p align="center">Backend developer focused on PHP, Symfony, DevOps, and AI-powered automation.</p>
+<h3 align="center">Backend developer focused on PHP, Symfony, DevOps, and AI-powered automation.</h3>
 <p align="center">
   <a href="https://becvar.xyz">Website</a> ·
   <a href="https://becvar.xyz/#work">Projects</a> ·
