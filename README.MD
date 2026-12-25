@@ -6,7 +6,7 @@
   <a href="mailto:lukas@becvar.xyz">lukas@becvar.xyz</a>
 </p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=php,symfony,cpp,go,docker,linux,mysql,git&perline=8" alt="Tech stack icons" />
+  <img src="https://skillicons.dev/icons?i=php,symfony,cpp,docker,linux,mysql,git&perline=8" alt="Tech stack icons" />
 </p>
 
 - Backend developer building APIs and web applications, primarily with **PHP** and **Symfony**.
