@@ -9,9 +9,6 @@
   <img src="https://skillicons.dev/icons?i=php,symfony,cpp,go,docker,linux,mysql,git&perline=8" alt="Tech stack icons" />
 </p>
 
----
-
-## About
 - Backend developer building APIs and web applications, primarily with **PHP** and **Symfony**.
 - Experienced with **Docker**, **CI/CD**, Linux administration, and production deployments.
 - Over the last ~1 year, I've also been spending more time with compiled languages like **C++** and **Go**.
