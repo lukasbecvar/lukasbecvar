@@ -11,12 +11,6 @@
 
 ---
 
-## Current Focus
-> **[Lorderon](https://presentation.lorderon.eu/)** — my main active project.  
-> Online MMORPG game server.
-- Presentation: [presentation.lorderon.eu](https://presentation.lorderon.eu/)
-- Project site: [lorderon.eu](https://lorderon.eu/)
-
 ## About
 - Backend developer building APIs and web applications, primarily with **PHP** and **Symfony**.
 - Experienced with **Docker**, **CI/CD**, Linux administration, and production deployments.
